@@ -463,17 +463,17 @@ jobs:
           persist-credentials: false
 
       - name: Download the immutable candidate and staging deployment evidence
-        uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: phishlens-release-candidate
           path: ${{ runner.temp }}/phishlens-candidate
 
-      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: phishlens-staging-deploy
           path: ${{ runner.temp }}/phishlens-candidate
 
-      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: phishlens-staging-database-evidence
           path: ${{ runner.temp }}/phishlens-candidate
@@ -560,11 +560,11 @@ jobs:
           persist-credentials: false
 
       - name: Download exact candidate ZIP and staging evidence
-        uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: phishlens-release-candidate
           path: ${{ runner.temp }}/phishlens-candidate
-      - uses: actions/download-artifact@634f93cb2916e3fdff6788551b99b062d0335ce0 # v5.0.0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: phishlens-staging-acceptance
           path: ${{ runner.temp }}/phishlens-candidate
